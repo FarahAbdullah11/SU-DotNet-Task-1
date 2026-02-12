@@ -1,0 +1,9 @@
+@rootURL = http://localhost:44319
+
+GET {{rootURL}}/api/Student
+
+###
+
+POST {{rootURL}}/api/Student
+Content-Type: application/json
+
